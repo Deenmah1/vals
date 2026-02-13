@@ -1,0 +1,77 @@
+@font-face {
+	font-family: 'script-bold-regular';
+	src: url("./script_bold_regular.ttf");
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	width: 100%;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	height: 100dvh;
+}
+
+main > div {
+	/* border: 2px solid red; */
+}
+
+main .img-wrapper {
+	height: 40%;
+	position: relative;
+}
+
+main .img-wrapper::before {
+	position: absolute;
+	content: '';
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-size: cover;
+	background-position: center !important;
+	background-repeat: no-repeat;
+	background-image: url('img/girl.png');
+}
+
+main .content-wrapper {
+	flex-grow: 1;
+	overflow-y: auto;
+}
+h1 {
+	color: #d33;
+	font-family: "script-bold-regular";
+}
+.notes p {
+	border-bottom: 1px solid #d33;
+	height: 30px;
+}
+
+@media (min-width: 976px) {
+	main {
+		flex-direction: row-reverse;
+	}
+
+	main > div {
+		height: 100% !important;
+	}
+
+	main .img-wrapper {
+		width: 40%;
+	}
+
+	main .img-wrapper::before {
+		background-position: bottom !important;
+		background-size: cover !important;
+	}
+
+	/* main .content-wrapper {
+		overflow-y: auto;
+	} */
+}
